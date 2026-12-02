@@ -28,7 +28,7 @@ export const projects: Project[] = [
     category: "DOCUMENT MANAGEMENT",
     description: "Internship project at DHA Lahore: a role-based portal to digitize and manage land records, with audit logging and analytics.",
     stack: ["PHP 8", "MySQL", "Bootstrap 5", "Chart.js"],
-    image: "/images/dha.jfif",
+    image: "/images/dha.jpg",
   },
   {
     title: "FinanceIQ — AI Financial Intelligence Platform",
