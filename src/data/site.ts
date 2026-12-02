@@ -62,12 +62,14 @@ export const projects: Project[] = [
     category: "WEB APP",
     description: "A responsive React app with live weather data from REST APIs and a theme that follows real conditions.",
     stack: ["React", "REST APIs", "JavaScript"],
+    image: "/images/weather.jpg",
   },
   {
     title: "Real Estate Listing Platform",
     category: "WEB PLATFORM",
     description: "A property buy-and-sell platform with map search, filters and agent chat.",
     stack: ["HTML", "CSS", "JavaScript"],
+    image: "/images/real-estate.jpg",
   },
 ];
 
